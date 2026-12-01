@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><title>The Tide Clock</title><style>
+@page { size: A5; margin: 20mm 17mm 22mm 17mm; @bottom-center { content: counter(page); font-size: 11px } }
+@page :left { @top-left { content: "THE TIDE CLOCK"; font: 10px "Inkwright Sans"; letter-spacing: 1.5px; color: #666 } }
+@page :right { @top-right { content: string(chapter); font: italic 11.5px "Inkwright Serif"; color: #666 } }
+@page :first { @top-right { content: none } @bottom-center { content: none } }
+html { font: 13.2px/1.52 "Inkwright Serif", serif; color: #1b1a18 }
+body { margin: 0; counter-reset: sec }
+.title { height: 520px; display: flex; flex-direction: column; justify-content: center; text-align: center; break-after: page }
+.title h1 { font: bold 46px/1.05 "Inkwright Serif"; margin: 0 } .title p { margin: 14px 0; text-align: center; text-indent: 0; font: italic 17px "Inkwright Serif" }
+.orn { width: 130px; height: 130px; margin: 0 auto 30px; border-radius: 50%; background: conic-gradient(#1f5a5c, #8fc1bb, #f3e2b8, #d98a5b, #1f5a5c); position: relative } .orn::after { content: ""; position: absolute; inset: 22px; border-radius: 50%; background: #fff }
+h2 { string-set: chapter content(); break-before: page; margin: 0 0 6px; padding-top: 70px; text-align: center; font: bold 27px/1.2 "Inkwright Serif" }
+.no { text-align: center; font: 11px "Inkwright Sans"; letter-spacing: 3px; color: #8a5a3c; margin: 0 0 26px }
+p { margin: 0; text-align: justify; text-indent: 1.5em; orphans: 2; widows: 2 } p.f, .no + p { text-indent: 0 }
+.cap { float: left; font: bold 58px/.8 "Inkwright Serif"; padding: 5px 8px 0 0; color: #1f5a5c }
+.fn { float: footnote; font-size: 10.6px; line-height: 1.4; text-indent: 0 }
+h3 { counter-increment: sec; margin: 20px 0 8px; font: bold 14.5px/1.3 "Inkwright Serif"; break-after: avoid } h3::before { content: counter(sec, upper-roman) ". " }
+blockquote { margin: 14px 24px; font-style: italic; break-inside: avoid }
+table { margin: 14px auto; border-collapse: collapse; font: 11px/1.4 "Inkwright Sans" } th, td { border-top: 1px solid #999; padding: 4px 12px } th { border-top: 2px solid #1b1a18; border-bottom: 1px solid #1b1a18; text-align: left } tr:last-child td { border-bottom: 2px solid #1b1a18 }
+</style></head><body>
+<section class="title"><div class="orn"></div><h1>The Tide Clock</h1><p>a chapter about water and gears</p></section>
+<h2>The House at the Sluice</h2><div class="no">CHAPTER ONE</div>
+<p class=f><span class=cap>T</span>he house stood with one wall in the water. My grandfather had built it that way so that he could hear the sluice from his bed, and because the council would not sell him land, only mud. At high tide the sea came up the steps and knocked.</p>
+<p>He was a maker of clocks, but not of the kind that tell the hour. He thought the hour was an invention of bakers. What he cared for was the tide, which comes fifty minutes later every day and never apologises.<span class=fn>The lunar day is about twenty-four hours and fifty minutes, so a tide clock with a single hand falls behind an ordinary one by that much.</span> He had made nine clocks that followed it and was not satisfied with any of them.</p>
+<p>I came to live with him in the spring I turned eleven. I brought a trunk, a coat that was too large, and a letter he did not open. He showed me the kitchen, the stair, and the workshop, in that order, and told me that I might touch anything in the first two.</p>
+<h3>The first rule</h3>
+<p class=f>The first rule of the workshop was that nothing could be set down on the long bench. The bench was for things that were being thought about. Finished work went on the shelves, and broken work on the floor, where it would be noticed.</p>
+<p>The second rule was that a wheel is not cut until it has been drawn three times: once from memory, once from measure, and once from the place where it will live. He kept the drawings in flat drawers that smelled of cedar, and there were more of them than there were books in the school.</p>
+<blockquote>A gear is a promise between two circles. If you cannot say what they have promised, do not cut the teeth.</blockquote>
+<p>He said this so often that I wrote it on the inside of my wrist, and then on the door, and it was there when the house was sold.</p>
+<h3>How it was driven</h3>
+<p class=f>The great clock took its power from a float in a well below the floor. When the water rose, the float rose with it and wound a weight; when the water fell, a ratchet held the weight and let it down through the train.<span class=fn>A maintaining ratchet of this sort keeps the train moving while the float changes direction, at the cost of a little friction.</span> It was driven by the thing that it measured, which pleased him more than I can say.</p>
+<p>There were four dials. The largest showed the state of the tide and had a single hand shaped like a heron. The others gave the age of the moon, the height to be expected, and a fourth number that he would not explain. I thought for a long time that it was a secret. It was a counter of the days since the mechanism had last been stopped.</p>
+<table><tr><th>Dial</th><th>Wheel</th><th>Teeth</th><th>Turn</th></tr><tr><td>Tide</td><td>great</td><td>235</td><td>12 h 25 m</td></tr><tr><td>Moon</td><td>second</td><td>118</td><td>29.5 d</td></tr><tr><td>Height</td><td>cam</td><td>60</td><td>14.8 d</td></tr><tr><td>Days</td><td>count</td><td>100</td><td>100 d</td></tr></table>
+<p>I learned to oil it with a feather. I learned to listen for the small catch at the top of the tide, when the float hung still and the whole house seemed to wait, and for the click after it that meant the water had turned. Sailors on the quay set their minds by that click. One of them told me that he had stopped looking at the sea altogether.</p>
+<h3>The night of the flood</h3>
+<p class=f>In the second winter there came a night when the wind held the ebb in the channel and would not let it go. The water rose on the steps, and stood, and rose again. The heron passed the top of its dial and went on, into a part of the ring where no figures had been drawn.</p>
+<p>My grandfather sat before the clock in his coat with the lamp beside him. He would not go upstairs. Every quarter of an hour he said a height aloud and I wrote it down, and it was always more than the one before. Toward four the float struck the underside of the floor with a sound like a fist.</p>
+<p>Then the hand stopped. He leaned forward. I think that he had waited nine clocks for this, to see whether the thing would fail honestly or lie. It stood for the space of eleven breaths, and I counted them, and then there was the click.</p>
+<p>We went out on the step with the lamp. The water was at the third stair and it was going down. He put his hand flat against the wall of the house, the way one would with a horse, and said that it would do.</p>
+<p>It was the only time I heard him say so of anything that he had made. In the morning he drew the missing figures on the ring himself, with a brush, and signed them with the date, and from then on the heron had farther to go.</p>
+<h3>What was left</h3>
+<p class=f>When the house was sold the clock was taken apart in a day by men who numbered every piece. I have the feather, and a wheel of a hundred teeth that counts to nothing now. On the sill above my desk it catches the light in the afternoon and lays a small bright gear on the wall, which moves, if one is patient, at about the pace of the tide.</p>
+</body></html>

@@ -1,0 +1,68 @@
+{
+ "block": {
+  "boxes": 12745,
+  "boxOK": 12745,
+  "docs": 1000,
+  "docOK": 1000
+ },
+ "float": {
+  "boxes": 12513,
+  "boxOK": 12314,
+  "docs": 1000,
+  "docOK": 966
+ },
+ "inline": {
+  "boxes": 3773,
+  "boxOK": 3698,
+  "docs": 1000,
+  "docOK": 972
+ },
+ "positioned": {
+  "boxes": 11268,
+  "boxOK": 11264,
+  "docs": 1000,
+  "docOK": 997
+ },
+ "flex": {
+  "boxes": 10941,
+  "boxOK": 10412,
+  "docs": 1000,
+  "docOK": 936
+ },
+ "grid": {
+  "boxes": 8784,
+  "boxOK": 8616,
+  "docs": 1000,
+  "docOK": 964
+ },
+ "table": {
+  "boxes": 15840,
+  "boxOK": 15349,
+  "docs": 1000,
+  "docOK": 964
+ },
+ "multicol": {
+  "boxes": 4047,
+  "boxOK": 3437,
+  "docs": 1000,
+  "docOK": 685
+ },
+ "writing": {
+  "boxes": 6874,
+  "boxOK": 6874,
+  "docs": 1000,
+  "docOK": 1000
+ },
+ "bidi": {
+  "boxes": 3126,
+  "boxOK": 3095,
+  "docs": 1000,
+  "docOK": 985
+ },
+ "html": {
+  "boxes": 1000,
+  "boxOK": 1000,
+  "docs": 1000,
+  "docOK": 1000
+ }
+}

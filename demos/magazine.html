@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>The Salt Road</title>
+<style>
+:root { --ink: #1d2320; --paper: #f7f3ea; --clay: #b8512e; --sea: #1f5a5c; --sand: #e4d4b4; --night: #12302f }
+* { box-sizing: border-box }
+html { background: #cfc6b4 }
+body { margin: 0; padding: 36px; width: 1640px; font: 17.5px/1.53 "Inkwright Serif", serif; color: var(--ink) }
+.spread { display: grid; grid-template-columns: 1fr 1fr; background: var(--paper); box-shadow: 0 30px 70px rgb(40 30 10 / .38), 0 4px 10px rgb(40 30 10 / .25); position: relative }
+.spread::after { content: ""; position: absolute; inset: 0 calc(50% - 60px); background: linear-gradient(90deg, rgb(40 30 10 / 0), rgb(40 30 10 / .16) 49.6%, rgb(40 30 10 / .28) 50%, rgb(40 30 10 / .12) 50.4%, rgb(40 30 10 / 0)) ; mix-blend-mode: multiply }
+.page { height: 1060px; position: relative; overflow: hidden }
+/* Left page: an illustration made of gradients, clipped shapes and blends. */
+.art { background: linear-gradient(#f2b56b 0%, #ee9a57 22%, #dd7049 36%, #b8512e 45%, #7c3f3a 55%, #12302f 100%) }
+.sun { position: absolute; left: 430px; top: 250px; width: 250px; height: 250px; border-radius: 50%; background: radial-gradient(circle, #fff4cf, #ffd88a 55%, #fdb765); box-shadow: 0 0 120px 30px rgb(255 214 140 / .65) }
+.ridge { position: absolute; left: 0; right: 0 }
+.r1 { top: 388px; height: 190px; background: linear-gradient(#95493c, #6b3a40); clip-path: polygon(0 62%, 8% 44%, 17% 58%, 27% 22%, 36% 48%, 46% 30%, 57% 60%, 66% 36%, 78% 8%, 88% 40%, 100% 20%, 100% 100%, 0 100%); opacity: .85 }
+.r2 { top: 455px; height: 190px; background: linear-gradient(#5e3a42, #2f3f49); clip-path: polygon(0 30%, 10% 48%, 22% 20%, 35% 56%, 48% 34%, 60% 62%, 72% 26%, 84% 50%, 100% 36%, 100% 100%, 0 100%) }
+.pan { position: absolute; left: 0; right: 0; top: 560px; bottom: 0; background: linear-gradient(#58707a 0, #2f5157 30%, #16393a) }
+.pans { position: absolute; left: -60px; right: -60px; top: 590px; height: 330px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 9px; transform: skewX(-24deg) }
+.pans i { background: linear-gradient(160deg, #f5d9a8, #d88e63 45%, #6b5f66); border-radius: 3px; opacity: .62 }
+.pans i:nth-child(3n) { background: linear-gradient(200deg, #fbe7c0, #e9a877 50%, #7d6a6a); opacity: .85 }
+.pans i:nth-child(4n+1) { background: linear-gradient(180deg, #c8dcd6, #5f8f90); opacity: .6 }
+.pans i:nth-child(7n+2) { background: linear-gradient(120deg, #fff3d9, #f0bd86); opacity: .9 }
+.shade { position: absolute; left: 0; right: 0; bottom: 0; height: 330px; background: linear-gradient(rgb(13 38 38 / 0), rgb(13 38 38 / .94) 58%) }
+.heap { position: absolute; width: 150px; height: 74px; background: linear-gradient(100deg, #fffaf0 10%, #efe0c8 45%, #b79f8c); clip-path: polygon(0 100%, 34% 18%, 46% 0, 55% 8%, 100% 100%) }
+.masthead { position: absolute; left: 70px; right: 70px; top: 46px; display: flex; justify-content: space-between; font: bold 13px/1 "Inkwright Sans"; letter-spacing: 3px; color: #5d2c1b }
+h1 { position: absolute; left: 62px; top: 84px; margin: 0; font: bold 158px/.86 "Inkwright Serif"; letter-spacing: -3px; color: #fff8e8; text-shadow: 0 5px 34px rgb(90 30 10 / .55) }
+.stand { position: absolute; left: 70px; bottom: 64px; width: 430px; margin: 0; color: #f8ead0; font-size: 23px; line-height: 1.36 }
+.credit { position: absolute; right: 70px; bottom: 68px; color: #d8c8a8; font: 12px/1.5 "Inkwright Sans"; letter-spacing: 1px; text-align: right }
+/* Right page: the story. */
+.story { padding: 58px 74px 0 }
+.kicker { display: flex; align-items: center; gap: 16px; font: bold 12.5px/1 "Inkwright Sans"; letter-spacing: 3px; color: var(--clay) }
+.kicker::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--clay), rgb(184 81 46 / 0)) }
+h2 { margin: 18px 0 8px; font: bold 47px/1.06 "Inkwright Serif"; letter-spacing: -.6px; color: var(--night) }
+.by { margin: 0 0 24px; font: italic 18px/1.4 "Inkwright Serif"; color: #5c5a4c }
+.cols { columns: 2; column-gap: 36px; column-rule: 1px solid #d8cbb0; text-align: justify; hyphens: none }
+.cols p { margin: 0; text-indent: 1.3em }
+.cols p.first { text-indent: 0 }
+.drop { float: left; font: bold 92px/.76 "Inkwright Serif"; color: var(--clay); padding: 8px 12px 0 0 }
+.pull { break-inside: avoid; margin: 18px 0; padding: 18px 0 16px; border-top: 3px double var(--sea); border-bottom: 3px double var(--sea); font: italic 24px/1.26 "Inkwright Serif"; color: var(--sea); text-align: center }
+.facts { margin-top: 26px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--sand); border: 1px solid var(--sand); border-radius: 12px; overflow: hidden }
+.facts div { background: #fffaf0; padding: 18px 20px 16px }
+.facts b { display: block; font: bold 38px/1 "Inkwright Sans"; color: var(--clay) }
+.facts span { display: block; margin-top: 7px; font: 13px/1.38 "Inkwright Sans"; color: #64604f }
+.folio { position: absolute; left: 74px; right: 74px; bottom: 34px; display: flex; justify-content: space-between; font: 12px/1 "Inkwright Sans"; letter-spacing: 2px; color: #8d8570 }
+</style>
+</head>
+<body>
+<div class="spread">
+  <section class="page art">
+    <div class="sun"></div>
+    <div class="ridge r1"></div><div class="ridge r2"></div>
+    <div class="pan"></div>
+    <div class="pans"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="heap" style="left:96px;top:640px"></div><div class="heap" style="left:300px;top:672px;transform:scale(1.3)"></div><div class="heap" style="left:560px;top:632px;transform:scale(.8)"></div>
+    <div class="shade"></div>
+    <div class="masthead"><span>MERIDIAN QUARTERLY</span><span>NO. 41</span></div>
+    <h1>The Salt<br>Road</h1>
+    <p class="stand">At the edge of an inland sea, four families still make salt with sun, wind and a wooden rake.</p>
+    <p class="credit">ILLUSTRATION DRAWN<br>IN CSS GRADIENTS</p>
+  </section>
+  <section class="page story">
+    <div class="kicker">FIELD NOTES</div>
+    <h2>What the water leaves behind</h2>
+    <p class="by">Words by Ines Calloway, from the pans at Orre</p>
+    <div class="cols">
+      <p class="first"><span class="drop">T</span>he pans are older than the town. They lie in rows below the dyke, each a little lower than the last, so that the sea can be led from one to the next and lose some of itself on the way. By the time it reaches the last row it is thick and slow and faintly pink, and it makes no sound when you pour it.</p>
+      <p>Maren Holt walks the boards at five in the morning, before the wind. She carries a rake taller than she is. The crystals form in the night as a skin, and if the skin sinks the salt turns grey and coarse. It has to be drawn off whole, in one pull, toward the body and up.</p>
+      <div class="pull">You do not make salt. You persuade the water to&nbsp;leave&nbsp;it.</div>
+      <p>There were sixty families here a century ago. A narrow railway took their harvest to the harbour, and the harbour sent it on to smokehouses along the whole coast. The rails were lifted long since, but the bed remains, a straight white path across the marsh that everyone still calls the road.</p>
+      <p>What keeps the four families going is not nostalgia. The salt is sold by weight in paper bags to bakers and to cooks, and there is never enough. A good year gives eleven weeks of harvest. A wet one gives five. Nobody hires help, since the work cannot be taught in a season.</p>
+      <p>The work has its own clock. The wind from the land is for drying and the wind from the sea is for filling, and on the days between them there are walls of clay to mend and the rakes to oil. Children learn the names of the pans before they learn the names of the months.</p>
+      <p>When the sun is down Maren opens the sluice by the width of a hand. The first pan darkens as it fills. Then she walks home along the road, and behind her the water begins again.</p>
+    </div>
+    <div class="facts">
+      <div><b>11</b><span>weeks of harvest in a dry summer, five in a wet one</span></div>
+      <div><b>7</b><span>pans in a row, each two fingers lower than the last</span></div>
+      <div><b>26%</b><span>salt by weight when the first crystals appear</span></div>
+    </div>
+    <div class="folio"><span>MERIDIAN</span><span>53</span></div>
+  </section>
+</div>
+</body>
+</html>

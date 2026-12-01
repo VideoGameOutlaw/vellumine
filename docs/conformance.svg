@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="562" viewBox="0 0 900 562" font-family="system-ui, sans-serif">
+<rect width="900" height="562" rx="14" fill="#fbfaf7"/>
+<text x="28" y="40" font-size="20" font-weight="700" fill="#1d2320">Agreement with headless Chromium</text>
+<text x="28" y="64" font-size="13" fill="#68655b">Random documents, boxes compared with getBoundingClientRect to within 0.15 px. Bars show boxes, dots whole documents.</text>
+<line x1="176" y1="84" x2="176" y2="522" stroke="#e4dfd3"/><text x="176" y="542" font-size="12" text-anchor="middle" fill="#8d8778">0%</text>
+<line x1="281" y1="84" x2="281" y2="522" stroke="#e4dfd3"/><text x="281" y="542" font-size="12" text-anchor="middle" fill="#8d8778">25%</text>
+<line x1="386" y1="84" x2="386" y2="522" stroke="#e4dfd3"/><text x="386" y="542" font-size="12" text-anchor="middle" fill="#8d8778">50%</text>
+<line x1="491" y1="84" x2="491" y2="522" stroke="#e4dfd3"/><text x="491" y="542" font-size="12" text-anchor="middle" fill="#8d8778">75%</text>
+<line x1="596" y1="84" x2="596" y2="522" stroke="#e4dfd3"/><text x="596" y="542" font-size="12" text-anchor="middle" fill="#8d8778">100%</text>
+<text x="162" y="110" font-size="14" text-anchor="end" fill="#1d2320">Block</text>
+<rect x="176" y="96" width="420.0" height="18" rx="4" fill="#1f7a6b"/>
+<circle cx="596.0" cy="105" r="5.5" fill="#fbfaf7" stroke="#1d2320" stroke-width="2"/>
+<text x="614" y="110" font-size="14" font-weight="700" fill="#1d2320">100.00%</text>
+<text x="688" y="110" font-size="12.5" fill="#68655b">12745 boxes in 1000 pages</text>
+<text x="162" y="148" font-size="14" text-anchor="end" fill="#1d2320">Vertical writing</text>
+<rect x="176" y="134" width="420.0" height="18" rx="4" fill="#1f7a6b"/>
+<circle cx="596.0" cy="143" r="5.5" fill="#fbfaf7" stroke="#1d2320" stroke-width="2"/>
+<text x="614" y="148" font-size="14" font-weight="700" fill="#1d2320">100.00%</text>
+<text x="688" y="148" font-size="12.5" fill="#68655b">6874 boxes in 1000 pages</text>
+<text x="162" y="186" font-size="14" text-anchor="end" fill="#1d2320">HTML parsing</text>
+<rect x="176" y="172" width="420.0" height="18" rx="4" fill="#1f7a6b"/>
+<circle cx="596.0" cy="181" r="5.5" fill="#fbfaf7" stroke="#1d2320" stroke-width="2"/>
+<text x="614" y="186" font-size="14" font-weight="700" fill="#1d2320">100.00%</text>
+<text x="688" y="186" font-size="12.5" fill="#68655b">1000 of 1000 trees</text>
+<text x="162" y="224" font-size="14" text-anchor="end" fill="#1d2320">Positioned</text>
+<rect x="176" y="210" width="419.9" height="18" rx="4" fill="#1f7a6b"/>
+<circle cx="594.7" cy="219" r="5.5" fill="#fbfaf7" stroke="#1d2320" stroke-width="2"/>
+<text x="614" y="224" font-size="14" font-weight="700" fill="#1d2320">99.96%</text>
+<text x="688" y="224" font-size="12.5" fill="#68655b">11268 boxes in 1000 pages</text>
+<text x="162" y="262" font-size="14" text-anchor="end" fill="#1d2320">Bidirectional text</text>
+<rect x="176" y="248" width="415.8" height="18" rx="4" fill="#1f7a6b"/>
+<circle cx="589.7" cy="257" r="5.5" fill="#fbfaf7" stroke="#1d2320" stroke-width="2"/>
+<text x="614" y="262" font-size="14" font-weight="700" fill="#1d2320">99.01%</text>
+<text x="688" y="262" font-size="12.5" fill="#68655b">3126 boxes in 1000 pages</text>
+<text x="162" y="300" font-size="14" text-anchor="end" fill="#1d2320">Floats</text>
+<rect x="176" y="286" width="413.3" height="18" rx="4" fill="#3b78a8"/>
+<circle cx="581.7" cy="295" r="5.5" fill="#fbfaf7" stroke="#1d2320" stroke-width="2"/>
+<text x="614" y="300" font-size="14" font-weight="700" fill="#1d2320">98.41%</text>
+<text x="688" y="300" font-size="12.5" fill="#68655b">12513 boxes in 1000 pages</text>
+<text x="162" y="338" font-size="14" text-anchor="end" fill="#1d2320">Grid</text>
+<rect x="176" y="324" width="412.0" height="18" rx="4" fill="#3b78a8"/>
+<circle cx="580.9" cy="333" r="5.5" fill="#fbfaf7" stroke="#1d2320" stroke-width="2"/>
+<text x="614" y="338" font-size="14" font-weight="700" fill="#1d2320">98.09%</text>
+<text x="688" y="338" font-size="12.5" fill="#68655b">8784 boxes in 1000 pages</text>
+<text x="162" y="376" font-size="14" text-anchor="end" fill="#1d2320">Inline</text>
+<rect x="176" y="362" width="411.7" height="18" rx="4" fill="#3b78a8"/>
+<circle cx="584.2" cy="371" r="5.5" fill="#fbfaf7" stroke="#1d2320" stroke-width="2"/>
+<text x="614" y="376" font-size="14" font-weight="700" fill="#1d2320">98.01%</text>
+<text x="688" y="376" font-size="12.5" fill="#68655b">3773 boxes in 1000 pages</text>
+<text x="162" y="414" font-size="14" text-anchor="end" fill="#1d2320">Tables</text>
+<rect x="176" y="400" width="407.0" height="18" rx="4" fill="#3b78a8"/>
+<circle cx="580.9" cy="409" r="5.5" fill="#fbfaf7" stroke="#1d2320" stroke-width="2"/>
+<text x="614" y="414" font-size="14" font-weight="700" fill="#1d2320">96.90%</text>
+<text x="688" y="414" font-size="12.5" fill="#68655b">15840 boxes in 1000 pages</text>
+<text x="162" y="452" font-size="14" text-anchor="end" fill="#1d2320">Flexbox</text>
+<rect x="176" y="438" width="399.7" height="18" rx="4" fill="#3b78a8"/>
+<circle cx="569.1" cy="447" r="5.5" fill="#fbfaf7" stroke="#1d2320" stroke-width="2"/>
+<text x="614" y="452" font-size="14" font-weight="700" fill="#1d2320">95.16%</text>
+<text x="688" y="452" font-size="12.5" fill="#68655b">10941 boxes in 1000 pages</text>
+<text x="162" y="490" font-size="14" text-anchor="end" fill="#1d2320">Multi-column</text>
+<rect x="176" y="476" width="356.7" height="18" rx="4" fill="#c08a3e"/>
+<circle cx="463.7" cy="485" r="5.5" fill="#fbfaf7" stroke="#1d2320" stroke-width="2"/>
+<text x="614" y="490" font-size="14" font-weight="700" fill="#1d2320">84.93%</text>
+<text x="688" y="490" font-size="12.5" fill="#68655b">4047 boxes in 1000 pages</text>
+</svg>
